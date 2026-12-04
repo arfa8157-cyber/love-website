@@ -28,7 +28,7 @@ export const RecipientForm: React.FC<RecipientFormProps> = ({
           type="text"
           value={value}
           onChange={(e) => onChange(e.target.value)}
-          placeholder=" ادخل الاسم"
+          placeholder=" rehab"
           disabled={disabled}
           autoComplete="off"
           aria-invalid={!!error}
