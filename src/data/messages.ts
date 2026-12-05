@@ -3,8 +3,8 @@ import type { RomanticMessage } from '../types';
 export const ROMANTIC_MESSAGES: RomanticMessage[] = [
   {
     id: 'msg-1',
-    title: 'قمرين في سماء واحدة',
-    body: 'كلما نظرتُ إلى عينيكِ تساءلت، كيف يمكن لكونٍ كامل من السحر والهدوء أن يجتمع في نظرة واحدة؟ أنتِ لستِ فقط قمراً يضيء عتمة ليلي، بل أنتِ الضياء الذي يعيد لروحي بهجتها.',
+    title: 'الكلام دا من قلبي لاكتر وحده حبيتها',
+    body: 'انتي بجد اكتر وحده شافت اي اللي جوايا وبجد من اكتر الاشخاص اللي عاوزها تفضل معايا لحد ما اموت واغلي',
     dir: 'rtl',
     date: 'رسالة الصباح',
     tag: 'عينيكِ',
@@ -21,8 +21,8 @@ export const ROMANTIC_MESSAGES: RomanticMessage[] = [
   },
   {
     id: 'msg-3',
-    title: 'زهرة لا تذبل أبدًا',
-    body: 'حين أهديكِ الورد، أعلم أنه يستحي من رقّة يديكِ، فالزهور تنحني احتراماً للجمال الذي ينبض في قلبكِ قبل ملامحكِ.',
+    title: 'رساله بتلخص اللي جوايا',
+    body: 'انتي حرفيا اللي نورتي حياتي يا رحاب فا بجد اتمني انك تسامحيني علشان بجد انتي فارقه معايا اوي وامي زهقت من كتر ما بجيب سيرتك قدامها فا انا بحبك اقسم بالله',
     dir: 'rtl',
     date: 'هدية القلب',
     tag: 'وردة بيضاء',
@@ -50,7 +50,7 @@ export const ROMANTIC_MESSAGES: RomanticMessage[] = [
 
 export const DEMO_CONFIG = {
   // Demo password clearly documented as required by specification
-  demoPassword: import.meta.env.VITE_DEMO_PASSWORD || '9102007',
+  demoPassword: import.meta.env.VITE_DEMO_PASSWORD || '11102007',
   backupHint: '❤️❤️',
   arabicHeading: 'قمرين دول ولا عنيك',
   defaultRecipient: 'حبيبتي'
